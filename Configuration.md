@@ -1,6 +1,10 @@
+# Getting Started
+
+
+# Configuration Options
 All configuration options have a default value associated with it. If an optional argument is not included in the configuration file then the default value is used.
 
-# Duration Options
+## Duration Options
 ```durationOptions```
 
 Type: **String**
@@ -14,7 +18,7 @@ The duration options in seconds to present in the drop-down menu.
 
 Must be in comma separated format.
 
-# Button 1 Text
+## Button 1 Text
 ```button1text```
 
 Type: **String**
@@ -26,7 +30,7 @@ Required: **No**
 
 Allows customization of the primary button.
 
-# Button 2 Text
+## Button 2 Text
 ```button2text```
 
 Type: **String**
@@ -39,7 +43,7 @@ Required: **No**
 
 Allows customization of the secondary button.
 
-# Icon
+## Icon
 ```icon```
 
 Type: **String**
@@ -54,7 +58,7 @@ Allows customizing the icon used in the prompt.
 See [swiftDialogs Icon Wiki](https://github.com/swiftDialog/swiftDialog/wiki/Customising-the-Icon) for more info.
 
 
-# Message
+## Message
 
 ```message```
 
@@ -68,7 +72,7 @@ Required: **No**
 
 Allows customization message displayed in in the prompt.
 
-# Width
+## Width
 ```width```
 
 Type: **Integer**
@@ -80,7 +84,7 @@ Required: **No**
 
 Allows customizing width of the prompt.
 
-# Height
+## Height
 ```height```
 
 Type: **Integer**
