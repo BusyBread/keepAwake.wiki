@@ -91,3 +91,4 @@ Required: **No**
 
 
 Allows customizing height of the prompt.
+
