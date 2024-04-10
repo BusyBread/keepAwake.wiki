@@ -1,4 +1,3 @@
-# Default Values
 All configuration options have a default value associated with it. If an optional argument is not included in the configuration file then the default value is used.
 
 # Duration Options
