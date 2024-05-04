@@ -4,8 +4,8 @@
 1. [swiftDialog](https://github.com/swiftDialog/swiftDialog/releases) v2.0 or later.
 2. Download the latest version of keepAwake.zsh
 
-# Configuration
-1. Apply a configurtion profile via your MDM to customize the user interface.
+# Getting Started
+1. Apply a configuration profile via your MDM to customize the user interface OR edit the script.
 
 # Configuration Options
 All configuration options have a default value associated with it. If an optional argument is not included in the configuration file then the default value is used.
